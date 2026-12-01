@@ -1,0 +1,145 @@
+{
+ "_meta": {
+  "site": "welfare.ephseed.com (bokjihelper.pages.dev)",
+  "purpose": "쿠팡 파트너스 카드용 상품 데이터 (coupang_cards.py 가 읽는다)",
+  "source": "ephraim/bokjihelper-picks.json (쿠팡 파트너스 Open API 조회 결과, 2026-12-01)",
+  "partnersId": "AF4166987",
+  "updated": "2026-12-01",
+  "note": [
+   "파트너스 API 인증키(Secret Key·Access Key)는 이 파일에 넣지 않는다 — 커밋 금지.",
+   "가격은 넣지 않는다 — 표시광고법 리스크. 카드에는 '가격·재고는 쿠팡에서 확인하세요'만 표기.",
+   "link.coupang.com 링크의 traceid·requestid 는 발급 세션값이라 나중에 만료될 수 있다.",
+   "링크가 죽으면 ephraim/picks_bokjihelper.py 로 JSON을 다시 뽑아 url 만 교체한다."
+  ]
+ },
+ "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "price_note": "가격·재고는 쿠팡에서 확인하세요.",
+ "products": {
+  "cushion": {
+   "group": "A",
+   "keyword": "욕창 방지 쿠션",
+   "name": "[34kg 탄탄한 고밀도폼] 유앤아이 자세변환용구 욕창방지 삼각쿠션 와상환자 체위변경 환자용 등받이 삼각베개, 1개",
+   "why": "재가 돌봄·와상 간병을 시작할 때 먼저 사는 욕창방지 삼각쿠션 — 체위변경과 등받이용",
+   "image": "https://ads-partners.coupang.com/image1/Vrb20IawhUPepc1EVuOoqbFA_6D9JvfDK8PjyZW5P6szzBlNtaNMQw8AlmlyouFoTK2m342bNNmm4Gv-iLA2ji-QgqnVOXzlS6VcBbAX8NEo79v5PHe6VnHKRZ5WuGXqE4LXMP5njIMyU3XbTjVpLrTzvzKkvO6xuaPNj8T1eiRhJWb6i_Ty1GIBNo-ZoZHfSiJm529ofMKdfjdX1E_VYRs37jbd70HWJxpG0JiIllIhqc8p0aQyeteonAJCC1-PtW5s6ta-Y3pPJ7xxYIfHu8Ua684FUfJbfSDD7L-_eHs6xugZUnA9RGNPu_s9fPyBKX5KOtMLX1TQC04mbLtOKOr06azoRCntfIvtc9-vShxp7YhNt2_dgRapxcR7VokbDZX2y4PgBwwW_mBs_X_37GgRGVuGpRZBYwYX53N5PQWZ-CDj8CDPYP2nee0Izd9s_Ux_hQr4DsGnBVBfqjPoUimgw87FXq2TNDJEB8dv8IBbyGVZoRKbE3mrfEGeRFsPlWZYDwMapBkLGEwIv4Tq4BMbwf8W7iwt1lYZY9LNc-cGmCbHOvGvcrCHmg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-cushion&pageKey=9493130966&itemId=28227374485&vendorItemId=96180671740&traceid=V0-153-e3d133db1e37a7ba&clickBeacon=92104a30-ed25-11f1-ada7-d2190c9f693f%7E3&requestid=20261201102144452304926206&token=31850C%7CMIXED&pt=1&slot=5",
+   "rocket": true
+  },
+  "diaper": {
+   "group": "A",
+   "keyword": "성인용 기저귀",
+   "name": "디펜드 안심케어 재접착식 매직테이프 성인용 겉기저귀",
+   "why": "거동이 어려운 어르신 배변 돌봄 — 재접착식 매직테이프 겉기저귀",
+   "image": "https://ads-partners.coupang.com/image1/u2XGuqGbgmxI_mnjuy1zy8sV0l4QUark6_JVX9xYdb4BZSis-BEDDuKuVxjyYv6cF-MEfF6UHAOxba6tone1nTZv4mbqkJm0QAT3TSUQbBhXOER1n3x5jRhnvON8csx3d6JxTcZ5LpmZD3QRhlNkZS1cWoTdkaDXvGjsSLxXF-K73fXzuGkslRpcShZY-iPyQPn7aJ3vfnftC9QvsUb9DHmxdMB7RYFz4iLi4W_b2XwRRoByX5jiwvdm8KYZrte02mPzRpPvBSRP1zxQL6gm-W4hlP3Gtr8Wu_QKAKmvwVl-Sg51-fAD0FQxdyZPFgSpVczwUaRg9PEkmWjnqIs3iAPPDwiZQ6RXdHVHKzdVUV-6lXhQsmOx44rdcQQjf6GyW3g8tZYlEYS6pcShEncOCdd4y310p6P2rJAWozMIC68neITyUxEvDUHBvkMARkiRKs8p3t8h3GVaI60-Nv-x3lRmDpzo4JS5Ne7SixG72Ug6Hcnp5dTSdyZWiCto0NpZ-xzahnGhMjybwPFKAo5wN9q4lXSSihoraZaZ9SFziAq9mOpklakd8OglE73znVn5vSHvB2Lwae3MaKi8V_dxpWEgrtrh63NMIzSl_UABvg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-diaper&pageKey=7670487864&itemId=28962640916&vendorItemId=95892713320&traceid=V0-153-934357f2f2f967a7&requestid=20261201102146042048175602&token=31850C%7CGM&pt=0&slot=6",
+   "rocket": true
+  },
+  "bath_chair": {
+   "group": "A",
+   "keyword": "목욕 의자",
+   "name": "노인 샤워의자 원형 6단계 높이조절 미끄럼방지 알루미늄 목욕의자 임산부 어르신 욕실 안전의자 BYTAN, White",
+   "why": "활동지원·방문목욕 때 쓰는 높이조절 목욕의자 — 미끄럼방지",
+   "image": "https://ads-partners.coupang.com/image1/SkOYPmvweEFl5zxfSt8bVt1ZcElt532U5OHOAK_Ns0A5aIyRKFKVroNGPbG3KB1CyTP54ULVwjy1jpDplRtG5334ISrriCsfmPR2i4Q50VH0ryFRomPBrVuY6uuCkoQ5uW44ONrwpEzeIftZlTrjnRL-llq30RISh0FCsvlC5nMEpDAMCv2NhBom59GlSp1FXibZGgkov6tEgAnwLmQlPMHQ9beS08XIiiqmkj91f9giLpJA3wvAVD520ifyfxB2Ll4JjrNkdNzzVL8fRO7HokQqNVeWZWIzDrx2w2kqPbtMs76jLw35edkAbg_mFpVtvfM6eZ1FJ0a2jY_PP51ML-ldnjw8PnF-9joL_tIk3h1YppMcoH9bbZbKeGBesm5b0vFoozv90f-3JLIuVQY8xnWwtpvg90gzIMxEMswNJkFyBo-jqn-kL8TdkqqwNLKgvEi-JiYx71wOr0_bgFarEiPkjqQAuG4TQmfjTnujXAM3whPqY0hmDUF5eH54Df2uNO85LYenV89gLC6F7BUNQGAjKNovme4MtZ9qBtzGjgtEWvAozUCRZaeO",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-bathchair&pageKey=9240766648&itemId=27324363593&vendorItemId=94290726321&traceid=V0-153-e915ff1b0ec83f2e&clickBeacon=93e70600-ed25-11f1-92f1-f09742998b5e%7E3&requestid=20261201102147539221677081&token=31850C%7CMIXED&pt=1&slot=4",
+   "rocket": true
+  },
+  "call_bell": {
+   "group": "A",
+   "keyword": "응급 호출벨",
+   "name": "링크맨 가정용 비상벨 세트 부모님 병원 노인 환자 응급벨 주방 거실, 수신기 1 + 호출벨 2 구성",
+   "why": "혼자 계신 어르신이 넘어졌을 때 부르는 무선 호출벨 — 수신기 1 + 호출벨 2",
+   "image": "https://ads-partners.coupang.com/image1/AXEMzwXd3CrSjqtSAUmud_eQsY1VtKOJhJClWZzwD9GY5HM1kbUUrAy0SLL3Wa3IR_kWx1VNmDYlL2i18w3lgo2vBJPgS34YbuNzrWhvV-XTZMkfkaSkBuDlr5jGwiLvtky6XzcyV4guGE7GiqOYTOLcohqZx-B-ezUkuGDDNi1N3jHREkhZW0MkolN1zjbRrMwmRsn2kMS28bdaFoJrogOHOdtzmyuGzbaoYSXtTZuWrGU414EUKkgcT5mrlEfEMW51tm1ZKtftFgT6pZq9rDIQH1MV_gplA-7MY0ZsG_3O_1-NAciXTbVt4BjxuIITNSsUrnH47uzDV1OLNaSRCs_5n-uwvglSIIHgR1XLQKwwVRG1wgeZniwnV-H23dwCIdDJEVHbvWwoJxkCVhM1g8rqJ4kHlxaK5wM2qAhzF0OP2v1UmCNqBBuFJzka274U2fxu0YvPydFuZ2SqW112eT5Sh16uaYA94IhJJKIhTSG61dziA99qNcOlxXweuMilQuChQr1WtM9j3XtiaA0BYgP-MD1paFqMk2nrkwz43usmGHxd-6latmJHHXNq-sMQUvi_7k2-AFVXNOCU0_Ll6UYxzM5SXXSc1K4frkTY",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-callbell&pageKey=9469285226&itemId=28183553577&vendorItemId=95324721757&traceid=V0-153-6a95d53881202f65&clickBeacon=94c64270-ed25-11f1-aee0-c3e9656a1f4f%7E3&requestid=20261201102149025188174205&token=31850C%7CMIXED&pt=1&slot=2",
+   "rocket": true
+  },
+  "pill_box": {
+   "group": "A",
+   "keyword": "약통 요일",
+   "name": "리빙하다 요일별 휴대용 원터치 약통 케이스, 2개",
+   "why": "하루 여러 번 먹는 약을 요일별로 나눠 담는 약통 — 복약 누락 방지",
+   "image": "https://ads-partners.coupang.com/image1/y-0sg1SxqcYDoOyvy9doUEVjYfNLBZMP-zAH0jVSIdRST4xSFdEbhjDON-ct9k-LWcudbMN3IkUe25OrqRFFCr2gOkZQshvTetqAn9CarNOLL8lsrMTWCmoqRPIGM8Qzos6YifvcN0qnc8D1DNokvs2I-adOxjyN4N8ShCDlOnxCY3KI6zhK3pu5sQ_a47RtApJ4GrIei4ZqHzOiUVLwYvnAvmQFxPouSqAJ17zO7Eux2GPlrwlfLsuDSHrpL8fA08a7LAVCbBJs6XdlezEPbUceKvUhYU1UwYZO5FQnhFbALlLBwwSwcP_RXpIlInS5A15EC2AFFgVsYQhxOvrNpP1Ovq6TQ0cjJyM-GtXkHXjRRTE4gefI7BQH0c1dfNX5xPNWQ7E4HIjb1l05FdYbd9nYzCAeZcaj024dq4EAL_4K7efNFkYI9u6t6lt6djdOwtyzpHVBmkSHKDrVUdBHFQcJdb5oHrZYKE0uujhzli__0vSBbIFV6VfZLxikIjIi_fNXFP7cNK1X64KV3LaTx7qOXVqSTxCUrpvQ7H9qYsba-X0fm2T4ymLNXuG8v-vnITeG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-pillbox&pageKey=9291698714&itemId=27519095297&vendorItemId=94482979912&traceid=V0-153-cc251a74fae1add1&clickBeacon=95aea6a0-ed25-11f1-81f7-dea8c7ec12e9%7E3&requestid=20261201102150579142018681&token=31850C%7CMIXED&pt=1&slot=1",
+   "rocket": true
+  },
+  "mouthwash": {
+   "group": "B",
+   "keyword": "구강 세정기",
+   "name": "비타할로 휴대용 무선 구강세정기",
+   "why": "임플란트·틀니 관리에 물을 뿌려 씻는 휴대용 구강세정기",
+   "image": "https://ads-partners.coupang.com/image1/C4csvRuCbTG4PyOTC11YEye1tyjDNnnYT2EQVHgtsqKLZ0GRS7M9zgKLCZoi-8pTE4XDCRb0ihBxDUnMofkXUZ0MGd0cO8Mo4-jKVgLTmmqQGw2OOnp8G5NmpNiRzBbcQNWEqMShLDkTxuRHQ6TYXQjZJQBCzyaX8Sa-KajDKclR50OOCjyn1KYEczn6yNKo6YbkMs1B07g3OPPL_8FPYklDiAKU4l0NX-JlqNG3G3pW3acRbTWWPtiaMyA69Ok5i09aEifVzS-MdztNtFOs34-rIHBMbkCSOCyYitdcLRR9NsmLdmJcEBV2qqDD8mHKgrv68ko6GnKJ-piqUSiDPMX5sM_vyF6EBhYgzO33fqEiIbfDCLwzKfFWhHu88BnbbfWteksF7ot20IzUoyTlkj5TCcp0_xnR_LPD3alq070Jbq-ReQ6au0FbQKRi_dnhDg8jRifeHGzkw7SfmzrsPrQbWIn2zevVAPW7EAM4DIwYS7xVU7hA0TT1UUKMJ5hKxNe0udtJFQ4jY09xC7Xx8L4D3ucKuSpHgIUh-JNzumO2g2GLiOWX3UNqrDVkWO79S5j9H-T6Daq0WgtVbJGvkw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-mouthwash&pageKey=4702868681&itemId=5925511130&vendorItemId=73223531885&traceid=V0-153-6cb921e58d29cc82&requestid=20261201102152051314234492&token=31850C%7CMIXED&pt=0&slot=5",
+   "rocket": true
+  },
+  "magnifier": {
+   "group": "B",
+   "keyword": "돋보기 확대경",
+   "name": "대형 경량 손잡이 독서용 돋보기 가벼운 확대경 책 읽기 보조 도구",
+   "why": "연금·보험 안내문의 작은 글씨를 확인할 때 쓰는 대형 돋보기",
+   "image": "https://ads-partners.coupang.com/image1/XWDjjVBXviuWLtfWXXzV62UbwfRHihuJ3iI4p5-XfNuzxmhqO02_0B6mh-tDURifZDGutia_CPk3ATKBFcsV_C4tsa5Bb7B3W7KtfV_fmCNr76pt026xgZURcD6_7LDMQ21fJnQu9oznVsB6gW6vSoywvvtvyUkq6LorlphsjEqg3XCbsdEhSeoDXxGgP-kJ_3N8wyaBOLp7CHtgxEurZRlDOf0QHsx8Hu2NPSna8Rv9bc6gWtKW7HLmWtIt2sMQqRCL48tggY5uJJ21DDpG2a9o6rBGEyjdUBl7yymuACQH45o3Sr5AsWuDtAKNdFA9ZXyFfM6E9OscKTXFuWGY-aYLiEn5wv8BT7ak_qD-n5oLpPAkIiuPZvP71YqJfErnZ25TshmNB1PSNBS4I-rMhMPEm2IWbSVcn4nwKMMalbLl1U5LY9kyoP0zQ81UybF847gkuqZ3URg5c6jojIyuRxe9SZS5j2x9gbWHVLMij6BGqOvwK7-QbdRvvl0CJ-nOOKdIDg9NWcqaBXaLqRH7g5Jg8u2AmKuxqnrh3wP8aSterM3ugKe-0X1_CaagM3wxq4XUmw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-magnifier&pageKey=9040042784&itemId=26523643565&vendorItemId=93497942896&traceid=V0-153-2fbe36e041b9ed8c&requestid=20261201102153509030352335&token=31850C%7CGM&pt=0&slot=9",
+   "rocket": true
+  },
+  "wipes": {
+   "group": "C",
+   "keyword": "아기 물티슈",
+   "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+   "why": "영유아 가구가 매달 다시 사는 아기 물티슈 — 70매 10개",
+   "image": "https://ads-partners.coupang.com/image1/5hHOQ2YEjRUX0ugk5syPFxPBppsj3BwaAKQYl_YwV4iRgSTIHCQqPWAfoSE4QqQ5UBZAhww0_2zIDdWnsr4QED3iXQ0LysqLNWcWXotwBSHw-XXCU3r1Ys9GvSCh4vUfKnVW2QpKZlS2wNTVktDjhM9JCF1Ip7EOG2W0fwemQVDG1KDtEZfL6ybjpbRbylMhLjX9xjnuTlSlKSk3bdVsg7NkHoEmYy_j7nH4Mmj9TkUS6a__x17ocMmynyIABCdGK8J0GuDODqvVSSE_K9qjDwNCjxEUSJFN2tiF13grB2zHGGlLDtWrhYK84_1ir7OQ0LF5lA_OIS_0JBSEokTis5su1bai_tu9XPEAnBsb9Rx6uE-1Vv7XWcF7wMZeDX4OFmj61Jq-NwIGJB1U9H0AJ2s21gUWss5Op63nnyEGd63rkdhC-_iaiL_BAR-qFAc41nRhkhYHnnhHxdhIBamafPQYGNozSmQ9SZgJUws8dfuEDCKxaGiTiUTgxY152BIoyiY1LJzRFC-ZV_DbmUHgG3dipLlvX5e8Cf88yEcRx2g=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-wipes&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-153-91fd29a018dd6edb&requestid=20261201102154975048178434&token=31850C%7CMIXED&pt=0&slot=4",
+   "rocket": true
+  },
+  "body_pillow": {
+   "group": "C",
+   "keyword": "임산부 수면 쿠션",
+   "name": "담다원 임산부 U자형 바디필로우 베개, 그레이",
+   "why": "임신 중 옆으로 누워 잘 때 몸을 받쳐주는 U자형 바디필로우",
+   "image": "https://ads-partners.coupang.com/image1/CuOLAeZ3RiaIcRoICpKMeGjm20t5mzhp_TbUOIksDQSwr5tuO_m_qseRvIWhwMEgzNQZBTgs8-RJBJJHwpaQ9KxDqM5Aws0VRbvJntZIMoiuxhbFf6X4IsSncRSmMjm051uXmZUXpzjukrhbkIrrLCVc4PX13VdsTLeH_BunEbETaCP9TrXn8LNLn93lMMtsvwB_OiyDYT1cyLxrX6IyM91gPAeGnWwB-MVShaRSSn5umjOWEXVSicy_2RfNfphZ6KrG1MHHE-gUJMSKgC3Dh_xZUaKISSV_wMI-7ZbPWSRcFsp4w1F43MB84ch1ktzhrQdsmO7qPqDf9cZFJA3ISouwv1zSamMvbXMx2wrFN8MTSlM7nuXRiwm8uhgi4YPIMoecczFh_24FKqk_xA96La9zzN72AuuSTNSMhTDBMXSmuptZ8DKhg5V9ZirCcIRMxTiqPnhLgoZb5WHnLPnKG1idfpTRtz1TSgyjQPT17Lt-U7WVIuC5_D4R_AhcTyxjx-d2Y9zbZV0_Fd4OqG91oAV8tpN0S0eBf8nfPL2f",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-bodypillow&pageKey=9165038993&itemId=27002600140&vendorItemId=93971309095&traceid=V0-153-2dbc53205f7252f6&clickBeacon=9926b660-ed25-11f1-ad47-05afd53b0f99%7E3&requestid=20261201102156370030353170&token=31850C%7CMIXED&pt=1&slot=1",
+   "rocket": true
+  },
+  "nursing_pillow": {
+   "group": "C",
+   "keyword": "수유 쿠션",
+   "name": "마더스베이비 유아용 와플 D자형 수유쿠션",
+   "why": "산후 수유 자세를 잡아주는 D자형 수유쿠션",
+   "image": "https://ads-partners.coupang.com/image1/p8MyPDHViuNQeQU9p4bIgG7_DhJHTKPSlHgM1cYJa-KAQ3_gLjnWpOb8OQfZFf87r-urV_7MiLEMIws9eXnBPSZ0ZKFLCITHOxIETHbMCFWJf2RYzVPbXcmJLmhImxZiI6le4KDi8zopjXAr3PZS7OYCMQGRm8_77ANRqFoZM02BJP0mpSa8f3Jzcid0u8JEVaNEvmcAmLmYoplES3bLDSAoiv3R2oH-2lMNHFW2yysMJt7OHe63WTjk75L2YsVIf2-YEzkz6MO3DJFiy0ZxOEiPqDlZK6qDeVh9CRPxDKoxEfW-L2ngk77KixY_dNBa8xDSPnAwwzwq5U7DMFeaH0yOpDEYb1101sbnL6Ob6cnU-9nE99XkyS02omOgPlVlCMJUHDs1EOGRbRKVx-bQ8xgG5lT-ISR2lP54YcsMeo2Rdp8b3y6Uf7wJ0iTTZU78OLkY471E0BoZHFgp8yr_xeP97PAmMmGEY2rf2RVKDdLT7kPSuqNwjDenS68EfahiDCkmRuHFETzSyAPFx9SmYEU8UdynOAnhXBHHWS-I1lmz6eu2WtOuwYrf",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-nursingpillow&pageKey=8693383103&itemId=25240800199&vendorItemId=92236845222&traceid=V0-153-c5113e52f6795149&requestid=20261201102157754098501545&token=31850C%7CMIXED&pt=0&slot=1",
+   "rocket": true
+  },
+  "draft_tape": {
+   "group": "D",
+   "keyword": "문풍지",
+   "name": "코멧 국내생산 사계절 우레탄 문풍지 3M",
+   "why": "창틀 틈새로 새는 바람을 막아 난방비를 줄이는 우레탄 문풍지",
+   "image": "https://ads-partners.coupang.com/image1/GnDyMKMNhGepLw8OGqVMfp1DU9huyBRnyoZMtOGfcIxjPr5AJeyoHlfasQVI2Yn4dYU_lWLRpIo7QKg2IkkQNJGFTb7-UTpMFohzmDyMFrvKbziMg4RLS9GSiscLioRQFlW8MDcr8NRBhSKpr5prJyEc-1xV1lf5PU_2ZtOGrGw3u-u-wcKQkM21BZVS6A1Upyy9rQmzWivn4xdoSv2FXHRIPlb5FjO4Iv9vRvvRW-7ChCLd6NcrQTZQJ5gDMiVemR3fAPhFp2ptmx5Or50SIgv8GhSJijJrBDkk1zaTwQ5CNpI1xywwkQhNFJquYkgMwcgCCo-rNiE5A7gQFUc41dYeN57uN2tL1ZnT8CE-n4n37hYWKf1hZsNQdKUtLSnTUprMKcbbbabAOzFaKz4zRURK15Q9S9oSOOBv9MvE9biU_iEk1EDWy8WuTo0IBIWVEbzoyzkuMd3vL0U3gE0pdydrJOeuboGWa8CmbAB73q8OEbnXPWvu6RIHW3RFS80c09Pm9F_ddAY4LxDy--MN0FmflujmOoVaVO6o-CsmERD-e3ha30zFYQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-drafttape&pageKey=8301704105&itemId=23949616846&vendorItemId=90971336248&traceid=V0-153-74fc51e5099fa497&requestid=20261201102159097278512764&token=31850C%7CMIXED&pt=0&slot=7",
+   "rocket": true
+  },
+  "doc_tray": {
+   "group": "E",
+   "keyword": "서류 보관함",
+   "name": "A4 서류 정리함 문서 보관함 데스크 수납 트레이, 4단, 투명",
+   "why": "복지 신청에 필요한 A4 서류를 한곳에 꽂아두는 4단 서류 정리함",
+   "image": "https://ads-partners.coupang.com/image1/ffZ-40Qwsngj2mpUfdUSG-TRPU2fE9fhBIbR7E-Pt9XmR3FmJjDNooikyzjvQ0LKAxJDNe-HSNhxWKsYWmRNRPjwX5iXo_MUwFXvbR0hS-Sxal0Y7cIka8NOyeGbDEIV_xqQi1pqM8RFHTg8E3ezxnzSMtDKIh5hMC5NbfeBpANc0EwF_PxncJlI5u0l61YbPilh0A3DnRbWag7TEP4BIkz8LocMe8QMT_T-f7RzH5MR-qjliM7sShROGTqrVDVNKlUhW6fhPpWuVRYMqcpOzp-lrNsWyEKVpnDS1Ku9LxXWeP1HJo270e9BNuFxlQuqwNQIZyoIuDy0jfWLAj-pDLmCs7s8ThC5l-qtnGXD9GpVs0tf3-0ejD6bz5TPmYahUgRVa-31xN09P0Im6LxYDEzl3zPnnEpJga_Vf4DbwcENsmEHtjgD4Plg9XPPsZoq2lBqQfgOo-KhNlQmbs_T6wkjG878hrTyjy07KUvruKV5DNpHQTGQQ4xt-9YqhsBOySV6ZRykURi0M_tgekUo2-m542UmhIevolqqsbsivXNrknYkQ5HxYAUKTw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-doctray&pageKey=9652043237&itemId=28849661516&vendorItemId=93807412661&traceid=V0-153-7056212b89fcd1de&clickBeacon=9bc66780-ed25-11f1-af30-cdf9f17cb992%7E3&requestid=20261201102200762095015013&token=31850C%7CMIXED&pt=1&slot=1",
+   "rocket": true
+  },
+  "ledger": {
+   "group": "E",
+   "keyword": "가계부",
+   "name": "인디고 만년형 가계부 용돈기입장 간편 가계부 1년 다이어리",
+   "why": "매달 넣고 빼는 돈을 손으로 적어 확인하는 만년형 가계부",
+   "image": "https://ads-partners.coupang.com/image1/Gv9BVYZ2zW4YbUMGGn1AI4TDWCriIZZRgRAweQCBaX4b7RehACdYivDWdPYcuSGznkbXSTFiwuftwWmBx7wubplDndHjfXF3mD87lZ43SOS5Uk3A-GniNaZB8v5B28RQ8wQlKQGJ78vXew1T4R8xi193f7koEy_4ee22gTYb0iBan5mco3aEgiGN69G6qdzEGbNuy_GmPSjTH5I2aZwFSU_JEWpm_-3vqZJljz7iVnOdn9aI1oYNVFSSnVVsGHrwee50Aycxe0xzE6N-J8KA6IbwoOSCXzqdzhlPyFNk2yo5yUayW8pSr5wNhS7QM6qg1aUTKYBcj9Sghw4S-iEuKRQIzgku25QGc7kXy9UBT7N89Nh4ZY8QvZyROk3zgH_Ln7ots45OWEgMx8_ToMfj-k-uzJjv3CZOodc9EBwGRxeWYdd7LA79KHQ_wx4iFO_6dH-gHb-6Wqs7zDF9I1Xt7KtIhsi8b9M0Fzk6RKplufhAPNYDSsIAGwHq9Zlpzu-R4ro81qmQORRPoWxSbmpE3nQ1KVzKflBGvc34aOQo4Ndc0G7jv73TKz2wzYTs65Y_F3_ohA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-ledger&pageKey=9498754333&itemId=28296614010&vendorItemId=95249442491&traceid=V0-153-4e0ce62ed1a98005&requestid=20261201102202346098503071&token=31850C%7CMIXED&pt=0&slot=7",
+   "rocket": true
+  },
+  "timer": {
+   "group": "E",
+   "keyword": "학습 타이머",
+   "name": "하이쉬 무소음 뽀모도로 타이머 공부 시계, 1개, 화이트",
+   "why": "배움카드·평생교육 강좌를 들을 때 쓰는 무소음 학습 타이머",
+   "image": "https://ads-partners.coupang.com/image1/pLwANjv_kUY88gQXpKaIomkY222r0oHbTSIqprp5C1mNU2qjOILxYReGDoCpE6a56jW-LTbFeykAyKSv7wPlk6pGNcT3cOPVNiVEJgVGc2qZYNcxC1eEbl6uSs1HEdPiXJZ0UA3Ee2kti94Bmw9NavblrVq8kZ1gj4er_tbF6xpQR4cdVvUet19KKxMyygHLU-g7su2idxq3TKzz55IBWI3MyaOdCLV_IJYFhYbDa2bVP2vfBUOEntspDP5TVXG_HgxAVQcxVOuZ4Rpov80BhKt-TkEaqM3yObcd8aoHMrSGRvHIU2mWNnrABRpsHJtlcZnlrkxLXkVzhTMPG86yIoiHwnaFXq5qwBhd1hma_8y-_fJwYDGbEzBIo-vdsUhkXaYgCnyFnxFUFUdHUy9WzEEtmNmqUvAwFHjZzZH2Lxv6zOsbVyg6Wz7dNs1WpOuLzY26LIfhluYd5-YcUimS6FMFgGt9VROgMs0FSd_tBWRL0bqD6v38IOa9_Di4IP4rhLJJx4MGtRghNyxvolfPNpdZJvTbBdAxSVhqGCWh8PyOHcvu2b2khW5d",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&subid=bokjihelper-timer&pageKey=8209698565&itemId=23560151797&vendorItemId=90783514009&traceid=V0-153-e9f4910f6f3fec37&clickBeacon=9d9e34c0-ed25-11f1-a0df-9b075b9d07fd%7E3&requestid=20261201102203841098503507&token=31850C%7CMIXED&pt=1&slot=3",
+   "rocket": true
+  }
+ }
+}

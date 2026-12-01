@@ -6,9 +6,16 @@ publish.py — 글을 추가한 뒤 딱 한 번 실행하면 되는 마무리 �
     python3 publish.py
 
 이게 하는 일 (순서대로):
-  1) ads_fix.py  — 광고가 빠진 페이지에 애드핏 유닛 주입
-  2) seo_fix.py  — canonical·og·robots 메타 주입, sitemap.xml·robots.txt 재생성
-  3) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
+  1) ads_fix.py     — 광고가 빠진 페이지에 애드핏 유닛 주입
+  2) seo_fix.py     — canonical·og·robots 메타 주입, sitemap.xml·robots.txt 재생성
+  3) coupang_cards.py — 색인 글·허브에 쿠팡 파트너스 카드 삽입/갱신(멱등)
+  4) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
+
+왜 쿠팡 카드가 여기 들어왔나 (2026-12-01)
+-----------------------------------------
+카드도 "사람이 매번 기억해야 하는 단계"라서 같은 이유로 자동화에 넣었다.
+새 글을 올리고 publish.py 를 돌리면 글 성격에 맞는 상품 카드가 자동으로 붙고,
+카드가 붙은 글은 article.html 하단 공통 CTA 가 자동으로 숨겨진다.
 
 왜 이 파일이 생겼나 (2026-08-03)
 --------------------------------
@@ -156,12 +163,15 @@ def main():
     # 문제를 놓칠 뻔했다. 실패는 반드시 문제 목록에 올린다.
     failed = []
 
-    print("[1/2] 광고 주입 — ads_fix.py")
+    print("[1/3] 광고 주입 — ads_fix.py")
     if not run("ads_fix.py"):
         failed.append("ads_fix.py")
-    print("\n[2/2] SEO 정비 — seo_fix.py")
+    print("\n[2/3] SEO 정비 — seo_fix.py")
     if not run("seo_fix.py"):
         failed.append("seo_fix.py")
+    print("\n[3/3] 쿠팡 카드 — coupang_cards.py")
+    if not run("coupang_cards.py"):
+        failed.append("coupang_cards.py")
 
     problems = audit()
     for f in failed:
