@@ -325,6 +325,31 @@ def write_sitemap(rels):
     return len(urls)
 
 
+# ── 기사 뷰어가 쓸 색인 제외 목록 ────────────────────────────────────
+# 2026-12-03: /article?type=news&id=N 은 본문을 archive/<기사>.html 로 불러온다.
+#   그 archive 페이지가 원문이므로 canonical 을 거기로 보낸다(중복 통합).
+#   단 그 archive 페이지가 noindex 면 canonical 이 색인 제외 페이지를 가리키게 되므로,
+#   그때는 자기 URL 을 쓴다 — 그러려면 뷰어 스크립트가 .noindex 목록을 알아야 한다.
+ART_MAP_BEGIN, ART_MAP_END = "<!-- NOINDEXDATA:BEGIN -->", "<!-- NOINDEXDATA:END -->"
+
+
+def inject_archive_map():
+    p = os.path.join(ROOT, "article.html")
+    if not os.path.exists(p):
+        return
+    with open(p, encoding="utf-8") as f:
+        src = f.read()
+    rels = sorted(r for r in NOINDEX if r.startswith("archive/"))
+    block = (ART_MAP_BEGIN + "\n"
+             '<script>window.__WELFARE_NOINDEX=%s;</script>\n' % json.dumps(rels, ensure_ascii=False)
+             + ART_MAP_END)
+    src = re.sub(r"[ \t]*" + re.escape(ART_MAP_BEGIN) + r".*?" + re.escape(ART_MAP_END) + r"[ \t]*\n?",
+                 "", src, flags=re.S)
+    src = re.sub(r"[ \t\n]*(<script type=\"module\">)", lambda m: "\n" + block + "\n" + m.group(1), src, count=1, flags=re.I)
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(src)
+
+
 def write_robots():
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("""User-agent: *
@@ -366,6 +391,7 @@ if __name__ == "__main__":
             ok_rels.append(rel)
     n = write_sitemap(ok_rels)
     write_robots()
+    inject_archive_map()
     print("메타 주입: %s" % ", ".join("%s %d개" % (k, v) for k, v in stats.items()))
     print("sitemap.xml: %d개 URL (%s)" % (n, SITE))
     print("robots.txt: 갱신 완료")
