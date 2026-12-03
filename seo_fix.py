@@ -39,6 +39,22 @@ OG_IMAGE    = SITE + "/assets/og-default.png"
 NAVER_VERIFY = "5bc28406d7eafc8b05bb80b396e15ab2fd366915"
 DEAD_DOMAINS = []          # canonical 이 잘못 가리키던 죽은 도메인들
 ARTICLE_RE  = re.compile(r"^\d{4}-\d{2}-\d{2}")   # 글로 취급할 파일명 패턴
+
+# 2026-12-03: 운영자(사업자) 표기 — ephseed.com·expectant.ephseed.com 에 이미 공개된 값만 쓴다.
+BIZ = {
+    "name": "에브라임 시드(Ephraim Seed)",
+    "ceo": "김남호",
+    "reg": "359-05-03748",
+    "addr": "인천광역시 연수구 아카데미로 446",
+    "tel": "010-5944-0714",
+    "mail": "ephraimseed88@gmail.com",
+}
+
+# 2026-12-03: 껍데기(셸) 페이지 — 기사 본문은 ?type=news&id=N 으로 클라이언트가 그린다.
+#   정적 canonical 을 /article 로 두면 모든 기사가 목록의 중복 페이지가 되므로
+#   이 파일에는 canonical·og:url 을 넣지 않고, article.html 스크립트가 기사별 자기 URL 로 넣는다.
+DYNAMIC_PAGES = {"article.html"}
+NO_SITEMAP    = {"article.html"}     # 내용 없는 껍데기라 사이트맵에서 뺀다
 # ────────────────────────────────────────────────────────────────────
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -166,7 +182,10 @@ def build_block(rel, src):
         '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
         '<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">',
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
-        '<link rel="canonical" href="%s">' % url,
+    ]
+    if rel not in DYNAMIC_PAGES:
+        parts.append('<link rel="canonical" href="%s">' % url)
+    parts += [
         '<meta name="robots" content="%s">' % (
             'noindex,follow' if is_noindex(rel)
             else 'index, follow, max-image-preview:large, max-snippet:-1'),
@@ -174,7 +193,10 @@ def build_block(rel, src):
         '<meta property="og:site_name" content="%s">' % esc(SITE_NAME),
         '<meta property="og:title" content="%s">' % esc(title),
         '<meta property="og:description" content="%s">' % esc(desc),
-        '<meta property="og:url" content="%s">' % url,
+    ]
+    if rel not in DYNAMIC_PAGES:
+        parts.append('<meta property="og:url" content="%s">' % url)
+    parts += [
         '<meta property="og:locale" content="ko_KR">',
         '<meta property="og:image" content="%s">' % OG_IMAGE,
         '<meta property="og:image:width" content="1200">',
@@ -243,14 +265,53 @@ def fix_file(rel):
     block = build_block(rel, src)
     src = re.sub(r"[ \t\n]*</head>", "\n" + block + "\n</head>", src, count=1, flags=re.I)
 
+    src = fix_bizfooter(src)
+
     with open(path, "w", encoding="utf-8") as f:
         f.write(src)
     return "ok"
 
 
+# ── 운영자(사업자) 정보 푸터 ──────────────────────────────────────────
+# 2026-12-03: 감사에서 "사업자 정보 없음(© 표기만)"이 지적됨.
+#   seo_fix.py 가 모든 페이지 </body> 직전에 같은 블록을 넣어 새 글에도 자동 적용된다.
+#   기존에 있던 회색 저작권 바(div 한 줄)는 이 블록으로 교체한다.
+FOOT_BEGIN, FOOT_END = "<!-- BIZINFO:BEGIN -->", "<!-- BIZINFO:END -->"
+LEGACY_FOOT_RE = re.compile(
+    r'[ \t]*<div style="text-align:center;padding:14px 10px;font-size:12px;color:#666;'
+    r'background:#f5f5f5;border-top:1px solid #e0e0e0;">.*?</div>[ \t]*\n?', re.S)
+
+
+def bizfooter_block():
+    return (
+        FOOT_BEGIN + "\n"
+        '<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;'
+        'color:#666;background:#f5f5f5;border-top:1px solid #e0e0e0;">\n'
+        '  <p style="margin:0;">%s · 대표 %s · 사업자등록번호 %s</p>\n'
+        '  <p style="margin:2px 0 0;">%s · 전화 %s · 이메일 %s</p>\n'
+        '  <p style="margin:2px 0 0;">© 2026 %s All Rights Reserved</p>\n'
+        "</div>\n"
+        % (BIZ["name"], BIZ["ceo"], BIZ["reg"], BIZ["addr"], BIZ["tel"], BIZ["mail"], BIZ["name"])
+    ) + FOOT_END
+
+
+def fix_bizfooter(src):
+    # 재실행 안전: 기존 블록과 그 앞뒤 빈 줄을 함께 지운 뒤 </body> 직전에 다시 넣는다.
+    src = re.sub(r"(?:[ \t]*\n)*[ \t]*" + re.escape(FOOT_BEGIN) + r".*?" + re.escape(FOOT_END) + r"[ \t]*\n*",
+                 "", src, flags=re.S)
+    src = LEGACY_FOOT_RE.sub("", src)
+    m = re.search(r"[ \t]*</body>", src, flags=re.I)
+    if not m:
+        return src
+    head = re.sub(r"\n{2,}$", "\n", src[:m.start()])
+    return head + "\n" + bizfooter_block() + "\n" + src[m.start():]
+
+
 def write_sitemap(rels):
     # --- 2026-09-07 색인정리: .noindex 목록에 있는 페이지는 sitemap 에서 제외 ---
     rels = [_r for _r in rels if not is_noindex(_r)]
+    # --- 2026-12-03: 내용 없는 껍데기(article.html)는 사이트맵에서 제외 ---
+    rels = [_r for _r in rels if _r not in NO_SITEMAP]
     urls = []
     for rel in rels:
         pr = "1.0" if rel == "index.html" else ("0.8" if "/" not in rel else "0.7")
