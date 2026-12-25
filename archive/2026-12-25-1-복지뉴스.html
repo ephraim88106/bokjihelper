@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>호스피스 완화의료 뜻 — 입원형·가정형·자문형 세 유형과 동의서 작성 시점</title>
+<meta name="description" content="호스피스·완화의료가 무엇인지, 입원형·가정형·자문형 세 유형의 대상 질환 차이와 담당의사 상담부터 의사소견서 준비, 이용 동의서 작성까지의 순서를 2026년 12월 기준 공개 자료로 정리했습니다.">
+<style>
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; background: #f8f9fa; color: #222; line-height: 1.7; }
+  .container { max-width: 720px; margin: 0 auto; background: #fff; padding: 24px 20px 40px; }
+  .top-meta { font-size: 12px; color: #888; margin-bottom: 8px; }
+  .section-badge { display: inline-block; background: #00796b; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 12px; }
+  h1 { font-size: 26px; font-weight: 900; line-height: 1.35; color: #1a1a1a; margin-bottom: 18px; word-break: keep-all; }
+  .hook { border-left: 5px solid #00796b; padding: 14px 18px; background: #e0f2f1; border-radius: 0 8px 8px 0; margin-bottom: 22px; font-size: 15px; }
+  .hook .highlight { color: #004d40; font-weight: 900; }
+  .summary-box { background: #e8f5e9; border: 2px solid #2e7d32; border-radius: 12px; padding: 18px 20px; margin-bottom: 26px; }
+  .summary-box h2 { color: #2e7d32; font-size: 16px; font-weight: 900; margin-bottom: 10px; border: none; padding: 0; }
+  .summary-box ul { padding-left: 18px; font-size: 14px; line-height: 1.9; }
+  .summary-box li { margin-bottom: 4px; }
+  h2 { font-size: 19px; font-weight: 900; color: #004d40; margin: 28px 0 12px; border-bottom: 2px solid #80cbc4; padding-bottom: 6px; }
+  h3 { font-size: 16px; font-weight: 700; color: #333; margin: 18px 0 8px; }
+  p { font-size: 14.5px; line-height: 1.8; margin-bottom: 10px; color: #333; }
+  .info-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 14px; }
+  .info-table th { background: #00796b; color: #fff; padding: 10px 12px; text-align: left; }
+  .info-table td { border: 1px solid #e0e0e0; padding: 10px 12px; vertical-align: top; }
+  .info-table tr:nth-child(even) td { background: #e0f2f1; }
+  .table-wrap { overflow-x: auto; }
+  .big-number { font-size: 20px; font-weight: 900; color: #004d40; }
+  .formula { background: #f1fbfa; border: 1px solid #80cbc4; border-radius: 10px; padding: 16px 18px; margin-bottom: 20px; font-size: 14.5px; line-height: 1.9; word-break: keep-all; }
+  .formula b { color: #004d40; }
+  .svg-wrap { background: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 16px; margin-bottom: 24px; overflow-x: auto; }
+  .svg-title { font-size: 14px; font-weight: 700; color: #555; text-align: center; margin-bottom: 10px; }
+  .steps { margin-bottom: 20px; }
+  .step { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; padding: 12px 14px; background: #e0f2f1; border-radius: 8px; }
+  .step-num { min-width: 30px; height: 30px; background: #00796b; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 14px; flex-shrink: 0; }
+  .step-text { font-size: 14px; line-height: 1.6; }
+  .deadline-box { border: 2px dashed #00796b; background: #f1fbfa; border-radius: 10px; padding: 16px 18px; margin-bottom: 22px; }
+  .deadline-box h3 { color: #004d40; margin-bottom: 8px; font-size: 16px; }
+  .deadline-box p { font-size: 14px; color: #555; margin: 0 0 6px; }
+  .checklist { background: #e0f2f1; border-radius: 10px; padding: 16px 18px; margin-bottom: 22px; }
+  .checklist h2 { border-color: #80cbc4; color: #004d40; margin-top: 0; }
+  .check-item { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; margin-bottom: 8px; }
+  .check-item .chk { color: #004d40; font-weight: 900; font-size: 18px; flex-shrink: 0; line-height: 1.2; }
+  .caution { background: #e0f2f1; border-left: 4px solid #c62828; border-radius: 0 8px 8px 0; padding: 14px 16px; margin-bottom: 22px; font-size: 14px; }
+  .caution-item { margin-bottom: 6px; }
+  .contact-box { background: #e0f2f1; border-radius: 12px; padding: 16px 20px; margin-bottom: 24px; }
+  .contact-box h2 { color: #004d40; border-color: #80cbc4; margin-top: 0; }
+  .contact-row { font-size: 14px; margin-bottom: 6px; }
+  .contact-label { font-weight: 700; color: #555; }
+  .opinion-section { margin: 30px 0; }
+  .opinion-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .opinion-pro, .opinion-con { border-radius: 12px; padding: 20px; }
+  .opinion-pro { background: #e8f5e9; border-left: 5px solid #2e7d32; }
+  .opinion-con { background: #e0f2f1; border-left: 5px solid #c62828; }
+  .opinion-pro h3 { color: #1b5e20; margin-bottom: 14px; font-weight: 900; font-size: 17px; }
+  .opinion-con h3 { color: #b71c1c; margin-bottom: 14px; font-weight: 900; font-size: 17px; }
+  .opinion-card { background: #fff; padding: 14px 16px; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .opinion-card:last-child { margin-bottom: 0; }
+  .opinion-card .quote { font-size: 14px; line-height: 1.7; color: #333; font-style: italic; margin-bottom: 8px; }
+  .opinion-card .author { font-size: 12px; color: #777; text-align: right; font-weight: 700; margin: 0; }
+  .hashtags { font-size: 13px; color: #004d40; line-height: 2; margin-bottom: 20px; word-break: keep-all; }
+  .disclaimer { background: #f5f5f5; border-radius: 8px; padding: 14px 16px; font-size: 12.5px; color: #777; line-height: 1.7; margin-bottom: 14px; }
+  .written { font-size: 12px; color: #999; text-align: right; }
+  @media (max-width: 600px) {
+    h1 { font-size: 22px; }
+    .opinion-grid { grid-template-columns: 1fr; }
+    .container { padding: 18px 14px 32px; }
+  }
+</style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://welfare.ephseed.com/archive/2026-12-25-1-%EB%B3%B5%EC%A7%80%EB%89%B4%EC%8A%A4">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WelfareFinder">
+<meta property="og:title" content="호스피스 완화의료 뜻 — 입원형·가정형·자문형 세 유형과 동의서 작성 시점">
+<meta property="og:description" content="호스피스·완화의료가 무엇인지, 입원형·가정형·자문형 세 유형의 대상 질환 차이와 담당의사 상담부터 의사소견서 준비, 이용 동의서 작성까지의 순서를 2026년 12월 기준 공개 자료로 정리했습니다.">
+<meta property="og:url" content="https://welfare.ephseed.com/archive/2026-12-25-1-%EB%B3%B5%EC%A7%80%EB%89%B4%EC%8A%A4">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://welfare.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://welfare.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-25T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-25T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KJ560D6VGG"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KJ560D6VGG");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://welfare.ephseed.com/#organization", "name": "WelfareFinder", "url": "https://welfare.ephseed.com/"}, {"@type": "WebSite", "@id": "https://welfare.ephseed.com/#website", "url": "https://welfare.ephseed.com/", "name": "WelfareFinder", "description": "복지 제도와 지원금을 상황에 맞게 찾아주는 맞춤형 복지 정보 서비스", "inLanguage": "ko-KR", "publisher": {"@id": "https://welfare.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://welfare.ephseed.com/archive/2026-12-25-1-%EB%B3%B5%EC%A7%80%EB%89%B4%EC%8A%A4#page", "url": "https://welfare.ephseed.com/archive/2026-12-25-1-%EB%B3%B5%EC%A7%80%EB%89%B4%EC%8A%A4", "headline": "호스피스 완화의료 뜻 — 입원형·가정형·자문형 세 유형과 동의서 작성 시점", "description": "호스피스·완화의료가 무엇인지, 입원형·가정형·자문형 세 유형의 대상 질환 차이와 담당의사 상담부터 의사소견서 준비, 이용 동의서 작성까지의 순서를 2026년 12월 기준 공개 자료로 정리했습니다.", "inLanguage": "ko-KR", "image": "https://welfare.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://welfare.ephseed.com/#website"}, "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@id": "https://welfare.ephseed.com/#organization"}, "publisher": {"@id": "https://welfare.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<!-- ============================================= -->
+<!-- 카카오 애드핏 광고 — ads_fix.py 자동 주입      -->
+<!-- 직접 지우지 말 것. 지우면 그 페이지는 무수익.   -->
+<!-- ============================================= -->
+<div style="display:flex;justify-content:center;margin:12px 0;overflow:hidden;max-width:100%;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-GyFXAvGw6TskYQ5x"
+data-ad-width="728"
+data-ad-height="90"></ins>
+</div>
+<div class="kakao-right-fixed" style="position:fixed;top:100px;right:10px;z-index:1000;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-ZL2KaRsLAk3Ly1Ik"
+data-ad-width="160"
+data-ad-height="600"></ins>
+</div>
+<style>@media (max-width:1200px){.kakao-right-fixed{display:none !important;}}</style>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-WjaoW3Jzgq4B6IUW"
+data-ad-width="320"
+data-ad-height="50"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+
+<div class="container">
+  <div class="top-meta">복지 정보 · 의료 · 호스피스 · 완화의료 · 말기환자 · 연명의료</div>
+  <div class="section-badge">호스피스·완화의료</div>
+  <h1>호스피스 완화의료 뜻 — 입원형·가정형·자문형 세 유형과 동의서 작성 시점</h1>
+  <div class="hook">
+    이 글을 찾는 분은 대체로 이런 상황입니다.
+    <span class="highlight">가족이 말기 진단을 받아 호스피스가 무엇인지, 어떤 병원에서 어떻게 시작하는지 처음 알아보는 경우</span>,
+    <span class="highlight">집에서 지내고 싶어 하는 환자에게 가정형이 가능한지 궁금한 경우</span>,
+    그리고 <span class="highlight">호스피스와 연명의료 결정서류가 같은 것인지 헷갈리는 경우</span>입니다.
+    이 글은 보건복지부·질병관리청·국립연명의료관리기관 공개 자료를 바탕으로 2026년 12월 기준 구조를 정리합니다.
+  </div>
+  <div class="summary-box">
+    <h2>이것만 알면 됩니다</h2>
+    <ul>
+      <li><b>뜻</b> — 말기환자와 가족의 통증과 증상을 줄이고 심리·사회·영적 돌봄을 함께 제공하는 의료 서비스로, 치료를 포기하는 것이 아니라 돌봄의 목표를 편안함에 두는 방식입니다.</li>
+      <li><b>세 유형</b> — 입원형은 호스피스 병동, 가정형은 전문팀의 가정 방문, 자문형은 일반 병동·외래에서 호스피스팀이 자문하는 방식입니다.</li>
+      <li><b>대상 질환</b> — 입원형은 암 환자 중심이고, 가정형·자문형은 암 외에 후천성면역결핍증, 만성 폐쇄성 호흡기질환 등으로 범위가 넓은 것으로 안내됩니다.</li>
+      <li><b>시작 순서</b> — 담당의사 상담, 기관 선택, 의사소견서·진료기록 준비, 기관 방문 후 이용 동의서 작성 순으로 안내됩니다.</li>
+      <li><b>연명의료 서류와 구분</b> — 사전연명의료의향서·연명의료계획서는 호스피스 이용 서류와 별개이며, 호스피스를 이용하려고 반드시 작성해야 하는 것은 아닙니다.</li>
+    </ul>
+  </div>
+  <h2>호스피스·완화의료란</h2>
+  <p>호스피스·완화의료는 치료로 회복하기 어려운 말기환자와 가족이 신체 증상, 심리적 불안, 사회적 어려움을 덜 수 있도록 의사·간호사·사회복지사·성직자·자원봉사자가 팀으로 돕는 서비스입니다. 질병을 고치는 치료가 아니라 통증 조절과 삶의 질에 목표를 둔다는 점이 일반 입원 치료와 다릅니다. 법적 근거는 「호스피스·완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률」이며, 말기환자는 담당의사와 해당 분야 전문의 1명으로부터 수개월 이내에 사망할 것으로 예상된다는 진단을 받은 환자로 정의됩니다.</p>
+  <h2>세 가지 유형 비교</h2>
+  <div class="table-wrap">
+  <table class="info-table">
+    <tr><th>유형</th><th>서비스 장소</th><th>대상 질환(안내 기준)</th></tr>
+    <tr><td>입원형</td><td>보건복지부 지정 호스피스 병동</td><td>암 환자</td></tr>
+    <tr><td>가정형</td><td>환자의 집(전문팀 방문)</td><td>암 외 후천성면역결핍증, 만성 폐쇄성 호흡기질환 등 포함</td></tr>
+    <tr><td>자문형</td><td>일반 병동·외래</td><td>가정형과 같은 범위로 안내</td></tr>
+  </table>
+  </div>
+  <p>세 유형은 서로 연계되어 있어 입원형을 이용하다 가정형으로, 가정형이나 자문형을 이용하다 입원형으로 옮길 수 있다고 안내됩니다. 2026년에는 의료·요양 통합돌봄 전국 시행에 맞춰 가정형 호스피스 수가가 3월 1일부터 인상된 것으로 보도되었습니다. 가정형의 대상 질환 전체 목록(만성 간경화, 만성호흡부전 포함 여부)은 보도마다 표현이 달라 이 글에서는 단정하지 않았으니 기관에 확인하세요.</p>
+  <h2>이용 시작 순서</h2>
+  <div class="steps">
+    <div class="step"><div class="step-num">1</div><div class="step-text"><b>담당의사 상담</b> — 현재 병이 호스피스 대상인 말기 단계인지, 어느 유형이 맞는지 담당의사와 먼저 이야기합니다.</div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-text"><b>기관 선택</b> — 환자 상태와 거주지를 고려해 호스피스 전문기관을 고릅니다. 지정 기관은 중앙호스피스센터 누리집에서 확인합니다.</div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-text"><b>서류 준비</b> — 의사소견서 또는 진료의뢰서와 진료기록 사본이 안내되며, 기관에 따라 가족관계증명서 등을 추가로 요구합니다.</div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-text"><b>기관 방문과 이용 동의서</b> — 기관을 방문해 상담을 받고 호스피스 이용 동의서를 작성합니다. 가족이 대신 절차를 진행하는 경우도 안내됩니다.</div></div>
+    <div class="step"><div class="step-num">5</div><div class="step-text"><b>서비스 시작·유형 전환</b> — 상태와 희망에 따라 입원형과 가정형 사이를 옮길 수 있는지 기관과 상의합니다.</div></div>
+  </div>
+  <div class="formula">
+    <b>헷갈리기 쉬운 구분</b><br>
+    호스피스 이용 동의서 = 호스피스 기관 이용을 위한 서류<br>
+    사전연명의료의향서·연명의료계획서 = 연명의료(심폐소생술 등)를 어떻게 할지 정하는 별도 서류<br>
+    두 제도는 연결되어 있지만 하나를 쓴다고 다른 하나가 자동으로 정해지지 않습니다.
+  </div>
+  <h2>비용 구조</h2>
+  <p>암 환자의 호스피스 비용은 건강보험이 적용되고 본인부담률이 일반 입원보다 낮은 5% 수준으로 안내되는 자료가 많습니다. 입원형은 입원료·행위·약제·치료재료를 묶은 일당 정액 방식으로 안내됩니다. 다만 이번에 확인한 자료는 병원 안내 페이지와 보도 중심이어서 2026년 기준 본인부담률과 비급여 항목(상급병실료 등)은 단정하지 않고, 기관의 원무과 또는 국민건강보험공단 고객센터(1577-1000)에서 확인하도록 안내합니다.</p>
+  <div class="deadline-box">
+    <h3>확인되지 않은 부분</h3>
+    <p>가정형 대상 질환의 최신 고시 목록, 2026년 기준 본인부담률의 정확한 구간, 가정형 방문 1회 본인부담금은 이 글에서 확인한 자료로는 단정할 수 없어 수치를 적지 않았습니다. 일부 병원 안내에는 말기암 환자의 의사 방문 본인부담금 사례가 있으나 기관별 차이가 있어 일반화하지 않았습니다.</p>
+  </div>
+  <div class="checklist">
+    <h2>상담 전 점검 목록</h2>
+    <div class="check-item"><span class="chk">✓</span><span>진단명과 현재 병기를 담당의사에게 말기 판단 기준으로 확인했는지</span></div>
+    <div class="check-item"><span class="chk">✓</span><span>입원형·가정형·자문형 중 어느 유형을 원하는지 환자와 가족이 이야기했는지</span></div>
+    <div class="check-item"><span class="chk">✓</span><span>거주지 가까운 지정 기관의 대기 여부와 필요 서류를 전화로 확인했는지</span></div>
+    <div class="check-item"><span class="chk">✓</span><span>환자 본인의 의사를 먼저 듣고 가족 의견을 맞췄는지</span></div>
+  </div>
+  <div class="caution">
+    <div class="caution-item">⚠ 기관마다 입원 절차와 서류가 다를 수 있어 방문 전 전화 확인이 필요합니다.</div>
+    <div class="caution-item">⚠ 호스피스 이용은 치료 중단이 아니라 돌봄 목표의 전환이며, 상태에 따라 이용 방식을 바꿀 수 있습니다.</div>
+    <div class="caution-item">⚠ 이 글은 공개 안내를 정리한 것이며 개별 환자의 의학적 판단을 대신하지 않습니다.</div>
+  </div>
+  <div class="contact-box">
+    <h2>문의처</h2>
+    <div class="contact-row"><span class="contact-label">기관 찾기</span> 중앙호스피스센터 누리집</div>
+    <div class="contact-row"><span class="contact-label">건강보험 비용</span> 국민건강보험공단 고객센터(1577-1000)</div>
+    <div class="contact-row"><span class="contact-label">복지 상담</span> 보건복지상담센터 129</div>
+  </div>
+  <h2>찬반 논점</h2>
+  <div class="opinion-section">
+    <div class="opinion-grid">
+      <div class="opinion-pro">
+        <h3>제도 지지 측 논거</h3>
+        <div class="opinion-card"><p class="quote">"통증과 불안을 전문팀이 함께 다루면 환자와 가족의 삶의 질을 지킬 수 있다."</p><p class="author">— 의료·돌봄 현장에서 나오는 의견</p></div>
+        <div class="opinion-card"><p class="quote">"가정형이 있으면 집에서 지내려는 환자의 선택지가 넓어진다."</p><p class="author">— 제도 운영 논의에서 나오는 의견</p></div>
+      </div>
+      <div class="opinion-con">
+        <h3>보완 필요 측 논거</h3>
+        <div class="opinion-card"><p class="quote">"입원형이 암 환자 중심이라 다른 말기 질환 환자는 이용 기회가 좁다."</p><p class="author">— 제도 이용 논의에서 나오는 의견</p></div>
+        <div class="opinion-card"><p class="quote">"지정 기관이 지역에 따라 적어 대기와 이동 부담이 생긴다."</p><p class="author">— 제도 운영 논의에서 나오는 의견</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="hashtags">#호스피스 #완화의료 #가정형호스피스 #중앙호스피스센터 #보건복지부 #국민건강보험공단 #연명의료결정</div>
+  <div class="disclaimer">
+    이 글은 보건복지부·질병관리청·국립연명의료관리기관 등 공개 안내와 언론 보도를 바탕으로 작성되었습니다.
+    기준은 개정될 수 있어 이용하려는 호스피스 기관과 국민건강보험공단에서 최신 내용을 확인하시기 바랍니다.
+  </div>
+  <div class="written">작성일 2026-12-25 · WelfareFinder</div>
+</div>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f5f5f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
